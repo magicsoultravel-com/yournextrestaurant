@@ -1,6 +1,6 @@
-# Galant Warszawski - Static Website
+# Polish Restaurant - Static Website
 
-This is a static version of the Galant Warszawski restaurant website, converted from PHP to HTML/CSS/JavaScript for hosting on GitHub Pages.
+This is a static version of the Polish Restaurant website, converted from PHP to HTML/CSS/JavaScript for hosting on GitHub Pages.
 
 ## Structure
 
