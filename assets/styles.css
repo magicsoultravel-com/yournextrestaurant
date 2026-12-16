@@ -166,6 +166,30 @@ header nav {
     border-radius: 50%;
     cursor: pointer;
     box-shadow: 4px 4px 12px rgba(0,0,0,0.6), -4px -4px 12px rgba(45, 45, 45, 0.4);
+    /* Ensure button is always clickable */
+    pointer-events: auto;
+}
+
+/* Ensure floating button stays above all content including modals and popups */
+.floating-button {
+    z-index: 10002 !important;
+}
+
+/* Mobile: Larger touch target for better usability */
+@media (max-width: 768px) {
+    .floating-button {
+        padding: 18px 24px;
+        font-size: 1.1em;
+        min-width: 56px;
+        min-height: 56px;
+    }
+}
+
+/* Ensure button is visible in horizontal layout */
+#scrollytelling.layout-horizontal .floating-button,
+#scrollytelling.subpage-layout .floating-button {
+    z-index: 10002 !important;
+    bottom: 30px; /* Slightly higher to avoid potential overlap with nav dots */
 }
 
 .notepad-button:hover, .floating-button:hover {

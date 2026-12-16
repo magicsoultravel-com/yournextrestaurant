@@ -216,7 +216,11 @@
         // Re-initialize menu language
         if (typeof setMenuLanguage === 'function') {
             const htmlLang = document.documentElement.lang;
-            const menuLang = htmlLang === 'en' ? 'en' : (htmlLang === 'fr' ? 'fr' : (htmlLang === 'es' ? 'es' : 'pl'));
+            const menuLang = htmlLang === 'en' ? 'en' : 
+                             htmlLang === 'fr' ? 'fr' : 
+                             htmlLang === 'es' ? 'es' : 
+                             htmlLang === 'el' ? 'el' : 
+                             htmlLang === 'zh' ? 'zh' : 'pl';
             setMenuLanguage(menuLang);
         }
 

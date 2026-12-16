@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>菜单 - Polish Restaurant</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/styles-scrolly.css">
+    <link rel="stylesheet" href="assets/styles-modal.css">
+    <link rel="stylesheet" href="assets/styles-gfx.css">
+    <link rel="stylesheet" href="assets/styles-transitions.css">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/png">
+</head>
+<body>
+<header>
+    
+<button class="floating-button" id="toggle-modal-btn">菜单</button>
+
+<div class="modal-overlay" id="modal-overlay" style="display: none;">
+  <div class="modal-content a4-modal">
+    <span id="close-modal" class="close-button">×</span>
+    <div id="category-container"></div>
+
+    <div class="pagination">
+      <button id="prev-page" class="pagination-btn">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M15 18l-6-6 6-6" />
+        </svg>
+      </button>
+      <span id="page-counter"></span>
+      <button id="next-page" class="pagination-btn">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 18l6-6-6-6" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div id="top-banner">
+    <div class="logo-container">
+        <a href="index-zh.html" class="logo-link" title="返回顶部">
+            <img src="assets/img/logo.svg"
+                 alt="Polish Restaurant - Himalaya Cuisine"
+                 class="logo"
+        </a>
+    </div>
+    <div class="edge-text">
+    <nav>
+    <div style="text-align: left;">
+
+    <a href="javascript:void(0)" onclick="toggleMenuModal()" class="navigation__link"><h2>菜单</h2></a>
+    <a href="rezerwacje-zh.html" class="navigation__link"><h2>预订</h2></a>
+    <a href="lokalizacja-zh.html" class="navigation__link"><h2>位置</h2></a>
+    </div>
+    <div style="text-align: right;">
+    <a href="index.html">🇵🇱</a>&nbsp;
+    <a href="index-en.html">🇬🇧</a>&nbsp;
+    <a href="index-fr.html">🇫🇷</a>&nbsp;
+    <a href="index-es.html">🇪🇸</a>&nbsp;
+    <a href="index-el.html">🇬🇷</a>&nbsp;
+    <a href="index-zh.html">🇨🇳</a>
+    </div>
+    </nav>
+    </div>
+    </div>
+
+</header>
+<main>
+
+<div id="page-transition-wrapper">
+
+<section id="scrollytelling" class="subpage-layout">
+
+<div class="scroll-image" aria-hidden="true">
+<img id="scrolly-image" src="assets/img/1.jpg" alt="Menu scene">
+</div>
+
+<div class="scroll-text">
+<div class="step" data-img="assets/img/1.jpg">
+
+<h2>菜单</h2>
+<div class="cms-body">
+<p>完整菜单也可纸质版享用。</p>
+</div>
+</div>
+
+<div class="step" data-img="assets/img/2.jpg">
+
+<h2>开胃菜</h2>
+<div class="cms-body">
+<table class="style-table">
+<thead><tr><th>菜名</th><th>价格</th></tr></thead>
+<tbody>
+<tr><td>油炸鲑鱼配洋葱，波兰风味</td><td>25,00 zł</td></tr>
+<tr><td>奶油炸鱼<br><small style="color:#aaa">配热土豆，黄油和细香葱</small></td><td>30,00 zł</td></tr>
+<tr><td>牛碎肉配菜</td><td>48,00 zł</td></tr>
+<tr><td>苦瓜煎饼配酸奶</td><td>25,00 zł</td></tr>
+<tr><td>波兰风味冷肉拼盘</td><td>28,00 zł</td></tr>
+<tr><td>细腻叶子上的沙拉配黄油吐司</td><td>28,00 zł</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="step" data-img="assets/img/3.jpg">
+
+<h2>主菜</h2>
+<div class="cms-body">
+<table class="style-table">
+<thead><tr><th>菜名</th><th>价格</th></tr></thead>
+<tbody>
+<tr><td>鹅胃配葱</td><td>58,00 zł</td></tr>
+<tr><td>部长鸡炸排<br><small style="color:#aaa">烤土豆，蜜瓜焦糖胡萝卜或季节沙拉</small></td><td>68,00 zł</td></tr>
+<tr><td>牛肉梨肉炖菜<br><small style="color:#aaa">西尔维安 dumplings，炒甜菜或季节沙拉</small></td><td>75,00 zł</td></tr>
+<tr><td>乡村风味牛排<br><small style="color:#aaa">香草土豆，炒甜菜或季节沙拉</small></td><td>75,00 zł</td></tr>
+<tr><td>带骨猪排<br><small style="color:#aaa">香草土豆，炖卷心菜或奶油黄瓜沙拉</small></td><td>65,00 zł</td></tr>
+<tr><td>鳕鱼奶油酱<br><small style="color:#aaa">香草土豆，黄油烤青豆和面包</small></td><td>75,00 zł</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="step" data-img="assets/img/2.jpg">
+
+<h2>饮品</h2>
+<div class="cms-body">
+<table class="style-table">
+<thead><tr><th>菜名</th><th>价格</th></tr></thead>
+<tbody>
+<tr><td>黑茶</td><td>10,00 zł</td></tr>
+<tr><td>花香茶<br><small style="color:#aaa">(九香、绿茶、水果)</small></td><td>10,00 zł</td></tr>
+<tr><td>浓缩咖啡</td><td>8,00 zł</td></tr>
+<tr><td>拿铁咖啡</td><td>16,00 zł</td></tr>
+<tr><td>美式咖啡</td><td>10,00 zł</td></tr>
+<tr><td>白巧咖啡</td><td>18,00 zł</td></tr>
+<tr><td>阿佛朗托<br><small style="color:#aaa">香草冰淇淋</small></td><td>18,00 zł</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="step" data-img="assets/img/3.jpg">
+
+<h2>甜点</h2>
+<div class="cms-body">
+<table class="style-table">
+<thead><tr><th>菜名</th><th>价格</th></tr></thead>
+<tbody>
+<tr><td>苏丹奶油</td><td>25,00 zł</td></tr>
+<tr><td>W - Z 蛋糕我们的风格</td><td>22,00 zł</td></tr>
+<tr><td>冰淇淋杯</td><td>25,00 zł</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<script src="assets/scrollytelling.js"></script>
+<script src="assets/menu-modal.js"></script>
+<script src="assets/main.js"></script>
+<script src="assets/gfx-tuner.js"></script>
+<script src="assets/page-transitions.js"></section>
+
+</div>
+</main>
+<footer>
+
+<p>
+<a href="index-zh.html" style="color: #d0bf08;">Restauracja "Polish Restaurant"</a><br>
+星期二至星期日：11:00 - 22:00<br>
+星期一闭馆<br>
+ul. Swiętokrzyska 32<br>
+预订：(+48) 22 890 70 42<br>
+<p>&copy; <span id="current-year"></span> <a href="index-zh.html" style="color: #d0bf08;">polish-restaurant-in-the-himalayas.com</a></p>
+
+</footer>
+</body>
+</html>

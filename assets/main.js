@@ -10,7 +10,11 @@ document.addEventListener('DOMContentLoaded', () => {
 document.addEventListener('DOMContentLoaded', () => {
     // Check the HTML lang attribute to determine the page language
     const htmlLang = document.documentElement.lang;
-    const menuLang = htmlLang === 'en' ? 'en' : (htmlLang === 'fr' ? 'fr' : (htmlLang === 'es' ? 'es' : 'pl'));
+    const menuLang = htmlLang === 'en' ? 'en' : 
+                     htmlLang === 'fr' ? 'fr' : 
+                     htmlLang === 'es' ? 'es' : 
+                     htmlLang === 'el' ? 'el' : 
+                     htmlLang === 'zh' ? 'zh' : 'pl';
     
     // Call setMenuLanguage if it exists (from menu-modal.js)
     if (typeof setMenuLanguage === 'function') {

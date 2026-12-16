@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location - Polish Restaurant</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/styles-scrolly.css">
+    <link rel="stylesheet" href="assets/styles-modal.css">
+    <link rel="stylesheet" href="assets/styles-gfx.css">
+    <link rel="stylesheet" href="assets/styles-transitions.css">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/png">
+</head>
+<body>
+<header>
+    
+<button class="floating-button" id="toggle-modal-btn">Μενού</button>
+
+<div class="modal-overlay" id="modal-overlay" style="display: none;">
+  <div class="modal-content a4-modal">
+    <span id="close-modal" class="close-button">×</span>
+    <div id="category-container"></div>
+
+    <div class="pagination">
+      <button id="prev-page" class="pagination-btn">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M15 18l-6-6 6-6" />
+        </svg>
+      </button>
+      <span id="page-counter"></span>
+      <button id="next-page" class="pagination-btn">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 18l6-6-6-6" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div id="top-banner">
+    <div class="logo-container">
+        <a href="index-el.html" class="logo-link" title="Return to Top">
+            <img src="assets/img/logo.svg"
+                 alt="Polish Restaurant - Himalaya Cuisine"
+                 class="logo"
+        </a>
+    </div>
+    <div class="edge-text">
+    <nav>
+    <div style="text-align: left;">
+
+    <a href="javascript:void(0)" onclick="toggleMenuModal()" class="navigation__link"><h2>Μενού</h2></a>
+    <a href="rezerwacje-el.html" class="navigation__link"><h2>Κράτηση</h2></a>
+    <a href="lokalizacja-el.html" class="navigation__link"><h2>Τοποθεσία</h2></a>
+    </div>
+    <div style="text-align: right;">
+    <a href="index.html">🇵🇱</a>&nbsp;
+    <a href="index-en.html">🇬🇧</a>&nbsp;
+    <a href="index-fr.html">🇫🇷</a>&nbsp;
+    <a href="index-es.html">🇪🇸</a>&nbsp;
+    <a href="index-el.html">🇬🇷</a>
+    </div>
+    </nav>
+    </div>
+    </div>
+
+</header>
+<main>
+
+<div id="page-transition-wrapper">
+
+<section id="scrollytelling" class="subpage-layout">
+
+<div class="scroll-image" aria-hidden="true">
+<img id="scrolly-image" src="assets/img/3.jpg" alt="Location scene">
+</div>
+
+<div class="scroll-text">
+<div class="step" data-img="assets/img/3.jpg">
+
+<h2>Τοποθεσία</h2>
+<div class="cms-body">
+<p>Polish Restaurant - Himalaya Cuisine<br><br>
+
+Σε μια δραματική βουλή που βρίσκεται στο Νέπαλ<br><br>
+
+42° Νότια, 157° Ανατολή<br><br><br></p>
+</div>
+</div>
+
+<div class="step" data-img="assets/img/1.jpg">
+
+<h2>Ώρες λειτουργίας</h2>
+<div class="cms-body">
+<p>Δευτέρα: Κλειστό<br>
+Τρίτη-Κυριακή: 11:00 - 22:00</p>
+</div>
+</div>
+</div>
+</section>
+
+<script src="assets/scrollytelling.js"></script>
+<script src="assets/menu-modal.js"></script>
+<script src="assets/main.js"></script>
+<script src="assets/gfx-tuner.js"></script>
+<script src="assets/page-transitions.js"></section>
+
+</div>
+</main>
+<footer>
+
+<p>
+<a href="index-el.html" style="color: #d0bf08;">Polish Restaurant - Himalaya Cuisine</a><br>
+Τρίτη-Κυριακή: 11:00 - 22:00<br>
+Δευτέρα κλειστό<br>
+ul. Swiętokrzyska 32<br>
+Κράτηση: (+48) 22 890 70 42<br>
+<p>&copy; <span id="current-year"></span> <a href="index-el.html" style="color: #d0bf08;">polish-restaurant-in-the-himalayas.com</a></p>
+
+</footer>
+</body>
+</html>

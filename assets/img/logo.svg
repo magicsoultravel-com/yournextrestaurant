@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#8b4513"/>
+  <!-- Fork tines (three vertical lines) -->
+  <path d="M32 40h32M32 72h32M32 104h32" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <!-- Fork bottom curve -->
+  <path d="M32 104q0-20 0-40M64 104q0-20 0-40M96 104q0-20 0-40" stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- Knife blade -->
+  <path d="M80 4h48M80 24h48M80 44h48M80 64h48M80 84h48M80 104h48" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <!-- Knife point -->
+  <path d="M126 72q-8-8-8-16" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <!-- Decorative circle -->
+  <circle cx="64" cy="64" r="50" fill="none" stroke="#deb887" stroke-width="10"/>
+</svg>
