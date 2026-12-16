@@ -50,7 +50,7 @@ const products = [
       "name_zh": "波兰风味冷肉拼盘", "desc_zh": "" },
 
     { "index": "6", "category_index": "1", "price": "28,00",
-      "name_pl": "Sałatka na galantych liściach z maślaną kromką", "desc_pl": "",
+      "name_pl": "Sałatka na delikatnych liściach z maślaną kromką", "desc_pl": "",
       "name_en": "Salad on delicate leaves with buttery toast", "desc_en": "",
       "name_fr": "Salade sur feuilles délicates avec toast beurré", "desc_fr": "",
       "name_es": "Ensalada sobre hojas delicadas con tostada con mantequilla", "desc_es": "",
