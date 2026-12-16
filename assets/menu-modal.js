@@ -275,10 +275,35 @@ const products = [
 
 let currentLang = 'pl';
 let currentPage = 0;
+let currentCategory = null;
 
 function setMenuLanguage(lang) {
     currentLang = lang;
-    renderCategory();
+    if (currentCategory) {
+        renderCategory();
+    }
+}
+
+function toggleMenuModal() {
+    const overlay = document.getElementById('modal-overlay');
+    const toggleBtn = document.getElementById('toggle-modal-btn');
+    if (!overlay) return;
+
+    const isVisible = overlay.style.display === 'flex';
+
+    if (isVisible) {
+        overlay.style.display = 'none';
+        overlay.classList.remove('show');
+        if (toggleBtn) {
+            toggleBtn.innerHTML = getLabel('label1');
+        }
+    } else {
+        overlay.style.display = 'flex';
+        overlay.classList.add('show');
+        if (toggleBtn) {
+            toggleBtn.innerHTML = getLabel('label2');
+        }
+    }
 }
 
 function getLabel(labelKey) {
@@ -300,9 +325,10 @@ function getLabel(labelKey) {
 }
 
 function renderCategory() {
-    const container = document.getElementById('category-container');
-    container.innerHTML = '';
     currentCategory = categories[currentPage];
+    const container = document.getElementById('category-container');
+    if (!container) return;
+    container.innerHTML = '';
 
     const title = document.createElement('h1');
     title.textContent = currentCategory[`name_${currentLang}`] || currentCategory.name_en;
@@ -348,7 +374,10 @@ function renderCategory() {
 }
 
 function updatePageCounter() {
-    document.getElementById('page-counter').textContent = `${currentPage + 1} / ${categories.length}`;
+    const counter = document.getElementById('page-counter');
+    if (counter) {
+        counter.textContent = `${currentPage + 1} / ${categories.length}`;
+    }
 }
 
 // Initialize when DOM is ready
